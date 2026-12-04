@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>С праздником, папа!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <button type="button" id="open-btn" class="gift-btn">Нажми меня 🎁</button>
+
+    <div id="greeting-card" class="card hidden">
+      <h1>Дорогой папа!</h1>
+      <p>
+        Поздравляю тебя от всей души! Спасибо за твою поддержку, мудрость,
+        чувство юмора и за то, что на тебя всегда можно положиться.
+      </p>
+      <p>
+        Желаю крепкого здоровья, неиссякаемой энергии, отличного настроения
+        и побольше поводов для гордости и радости!
+      </p>
+      <p class="signature">С любовью ❤️</p>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const button = document.getElementById('open-btn');
+      const card = document.getElementById('greeting-card');
+
+      button.addEventListener('click', () => {
+        card.classList.remove('hidden');
+        button.style.display = 'none';
+      });
+    });
+  </script>
+</body>
+</html>
